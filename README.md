@@ -1,7 +1,3 @@
-Here is the same README **without emojis before the headings**:
-
----
-
 # Student Management System (C Project)
 
 This project is a **console-based Student Management System** written in **C language**.
@@ -93,5 +89,6 @@ guest guest123 GUEST
   * Float validation
 * Uses temporary file method for safe update/delete
 * Clean modular code structure
+
 
 
